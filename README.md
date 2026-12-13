@@ -4,7 +4,6 @@ This is my first python creation. It is a simple password checker.
 
 
 
-
 special_Chars = "!@#$%^&*()-_=+[]{}|;:',.<>?/"
 password = input("Enter your password: ")
 
